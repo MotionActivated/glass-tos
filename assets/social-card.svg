@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img"
+     aria-label="Glass TOS — The open standard for honest Terms of Service">
+  <rect width="1280" height="640" fill="#24292F"/>
+  <text x="640" y="150" text-anchor="middle" fill="#FFFFFF"
+        font-family="Verdana, DejaVu Sans, sans-serif" font-size="84"
+        font-weight="bold" letter-spacing="6">GLASS TOS</text>
+  <text x="640" y="218" text-anchor="middle" fill="#C9D1D9"
+        font-family="Verdana, DejaVu Sans, sans-serif" font-size="30">The open standard for honest Terms of Service</text>
+
+  <g transform="translate(340,430) scale(0.8)">
+    <circle r="158" fill="#F6F8FA"/>
+    <circle r="150" fill="none" stroke="#D4A017" stroke-width="6"/>
+    <circle r="120" fill="none" stroke="#24292F" stroke-width="2"/>
+    <text y="-32" text-anchor="middle" fill="#24292F"
+          font-family="Verdana, DejaVu Sans, sans-serif" font-size="28" font-weight="bold">GLASS TOS</text>
+    <text y="18" text-anchor="middle" fill="#D4A017"
+          font-family="Verdana, DejaVu Sans, sans-serif" font-size="44" font-weight="bold">GOLD</text>
+    <text y="50" text-anchor="middle" fill="#24292F"
+          font-family="Verdana, DejaVu Sans, sans-serif" font-size="18" letter-spacing="4">CERTIFIED</text>
+    <text y="80" text-anchor="middle" fill="#57606A"
+          font-family="Verdana, DejaVu Sans, sans-serif" font-size="16">90–100</text>
+  </g>
+
+  <g transform="translate(640,430) scale(0.8)">
+    <circle r="158" fill="#F6F8FA"/>
+    <circle r="150" fill="none" stroke="#C0C0C0" stroke-width="6"/>
+    <circle r="120" fill="none" stroke="#24292F" stroke-width="2"/>
+    <text y="-32" text-anchor="middle" fill="#24292F"
+          font-family="Verdana, DejaVu Sans, sans-serif" font-size="28" font-weight="bold">GLASS TOS</text>
+    <text y="18" text-anchor="middle" fill="#8B949E"
+          font-family="Verdana, DejaVu Sans, sans-serif" font-size="44" font-weight="bold">SILVER</text>
+    <text y="50" text-anchor="middle" fill="#24292F"
+          font-family="Verdana, DejaVu Sans, sans-serif" font-size="18" letter-spacing="4">CERTIFIED</text>
+    <text y="80" text-anchor="middle" fill="#57606A"
+          font-family="Verdana, DejaVu Sans, sans-serif" font-size="16">70–89</text>
+  </g>
+
+  <g transform="translate(940,430) scale(0.8)">
+    <circle r="158" fill="#F6F8FA"/>
+    <circle r="150" fill="none" stroke="#B87333" stroke-width="6"/>
+    <circle r="120" fill="none" stroke="#24292F" stroke-width="2"/>
+    <text y="-32" text-anchor="middle" fill="#24292F"
+          font-family="Verdana, DejaVu Sans, sans-serif" font-size="28" font-weight="bold">GLASS TOS</text>
+    <text y="18" text-anchor="middle" fill="#B87333"
+          font-family="Verdana, DejaVu Sans, sans-serif" font-size="44" font-weight="bold">BRONZE</text>
+    <text y="50" text-anchor="middle" fill="#24292F"
+          font-family="Verdana, DejaVu Sans, sans-serif" font-size="18" letter-spacing="4">CERTIFIED</text>
+    <text y="80" text-anchor="middle" fill="#57606A"
+          font-family="Verdana, DejaVu Sans, sans-serif" font-size="16">50–69</text>
+  </g>
+</svg>

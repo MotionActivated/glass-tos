@@ -1,5 +1,9 @@
 # Glass TOS Standard
 
+![Version](https://img.shields.io/badge/standard-v1.0-24292F)
+![License](https://img.shields.io/badge/license-CC%20BY%204.0-D4A017)
+![Status](https://img.shields.io/badge/status-open%20for%20adoption-2da44e)
+
 > The open standard for honest Terms of Service.
 
 **Glass TOS** is a policy framework and certification standard that requires companies to write Terms of Service agreements in plain English, with mutual protections for both parties, zero IP exploitation clauses, and a legally binding summary that users must acknowledge before acceptance.
