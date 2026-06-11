@@ -1,5 +1,9 @@
 # Glass TOS Standard
 
+![Version](https://img.shields.io/badge/standard-v1.0-24292F)
+![License](https://img.shields.io/badge/license-CC%20BY%204.0-D4A017)
+![Status](https://img.shields.io/badge/status-open%20for%20adoption-2da44e)
+
 > The open standard for honest Terms of Service.
 
 **Glass TOS** is a policy framework and certification standard that requires companies to write Terms of Service agreements in plain English, with mutual protections for both parties, zero IP exploitation clauses, and a legally binding summary that users must acknowledge before acceptance.
@@ -26,7 +30,7 @@ The five most dangerous predatory TOS structures:
 
 ## The solution
 
-Glass TOS is a measurable standard — not aspirational language. It has six enforceable principles, a compliance checklist, a tiered certification system, and a scoring rubric that can be run programmatically by tools like [TOScan](https://github.com/MotionActivated/toscan).
+Glass TOS is a measurable standard — not aspirational language. It has six enforceable principles, a compliance checklist, a tiered certification system, and a scoring rubric that can be run programmatically by tools like [TOScan](https://github.com/MotionActivated/toscan-engine).
 
 **Every Glass TOS certified agreement must:**
 - Be written in plain English with a mandatory summary
@@ -70,7 +74,7 @@ Companies may **not** display the Glass TOS badge while operating non-compliant 
 
 ## Scoring and automation
 
-Glass TOS compliance can be measured programmatically. The scoring rubric is implemented in [TOScan](https://github.com/MotionActivated/toscan) — an open-source tool that analyzes any TOS document against the Glass standard and returns a 0–100 score with per-dimension breakdown.
+Glass TOS compliance can be measured programmatically. The scoring rubric is implemented in [TOScan](https://github.com/MotionActivated/toscan-engine) — a tool that analyzes any TOS document against the Glass standard and returns a 0–100 score with per-dimension breakdown.
 
 ---
 
@@ -86,11 +90,11 @@ Glass TOS is an open standard. Contributions welcome:
 
 ## Versioning
 
-Current version: **v1.0 — April 2026**
+Current version: **v1.0 — June 2026**
 
-Future versions published at [glassTOS.com](https://glassTOS.com) (reserved).
+Future versions published in this repository. Canonical home: https://github.com/MotionActivated/glass-tos
 
 ---
 
-*Glass TOS v1.0 — DoAnything.com / XMK — Kyle Schmutzler*
+*Glass TOS v1.0 — Motion Activated / XMK — Kyle Schmutzler*
 *Open standard. Free to adopt. Trust by design.*
