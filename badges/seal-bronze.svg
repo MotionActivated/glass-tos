@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img"
+     aria-label="Glass TOS Bronze Certified seal, score 50 to 69">
+  <circle cx="160" cy="160" r="150" fill="none" stroke="#B87333" stroke-width="6"/>
+  <circle cx="160" cy="160" r="120" fill="none" stroke="#24292F" stroke-width="2"/>
+  <text x="160" y="128" text-anchor="middle" fill="#24292F"
+        font-family="Verdana, DejaVu Sans, sans-serif" font-size="28"
+        font-weight="bold">GLASS TOS</text>
+  <text x="160" y="178" text-anchor="middle" fill="#B87333"
+        font-family="Verdana, DejaVu Sans, sans-serif" font-size="44"
+        font-weight="bold">BRONZE</text>
+  <text x="160" y="210" text-anchor="middle" fill="#24292F"
+        font-family="Verdana, DejaVu Sans, sans-serif" font-size="18"
+        letter-spacing="4">CERTIFIED</text>
+  <text x="160" y="240" text-anchor="middle" fill="#57606A"
+        font-family="Verdana, DejaVu Sans, sans-serif" font-size="16">50–69</text>
+</svg>
