@@ -26,7 +26,7 @@ The five most dangerous predatory TOS structures:
 
 ## The solution
 
-Glass TOS is a measurable standard — not aspirational language. It has six enforceable principles, a compliance checklist, a tiered certification system, and a scoring rubric that can be run programmatically by tools like [TOScan](https://github.com/MotionActivated/toscan).
+Glass TOS is a measurable standard — not aspirational language. It has six enforceable principles, a compliance checklist, a tiered certification system, and a scoring rubric that can be run programmatically by tools like [TOScan](https://github.com/MotionActivated/toscan-engine).
 
 **Every Glass TOS certified agreement must:**
 - Be written in plain English with a mandatory summary
@@ -70,7 +70,7 @@ Companies may **not** display the Glass TOS badge while operating non-compliant 
 
 ## Scoring and automation
 
-Glass TOS compliance can be measured programmatically. The scoring rubric is implemented in [TOScan](https://github.com/MotionActivated/toscan) — an open-source tool that analyzes any TOS document against the Glass standard and returns a 0–100 score with per-dimension breakdown.
+Glass TOS compliance can be measured programmatically. The scoring rubric is implemented in [TOScan](https://github.com/MotionActivated/toscan-engine) — a tool that analyzes any TOS document against the Glass standard and returns a 0–100 score with per-dimension breakdown.
 
 ---
 
@@ -86,9 +86,9 @@ Glass TOS is an open standard. Contributions welcome:
 
 ## Versioning
 
-Current version: **v1.0 — April 2026**
+Current version: **v1.0 — June 2026**
 
-Future versions published at [glassTOS.com](https://glassTOS.com) (reserved).
+Future versions published in this repository. Canonical home: https://github.com/MotionActivated/glass-tos
 
 ---
 
