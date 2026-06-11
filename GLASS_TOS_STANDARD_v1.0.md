@@ -4,7 +4,8 @@
 
 **Version:** 1.0
 **Published:** April 2026
-**Author:** DoAnything.com / XMK — Kyle Schmutzler
+**Author:** Motion Activated / XMK — Kyle Schmutzler
+**Contact:** InMotion414@gmail.com
 **License:** CC Attribution 4.0 International
 
 ---
@@ -198,9 +199,9 @@ The TOScan report is not optional reading. The acceptance flow requires:
 
 ## 7. About This Document
 
-The Glass TOS standard is published as an open framework by DoAnything.com / XMK. It is free to adopt, reference, and build upon under the following conditions:
+The Glass TOS standard is published as an open framework by Motion Activated / XMK. It is free to adopt, reference, and build upon under the following conditions:
 
-- Attribution to the Glass TOS standard and DoAnything.com / XMK is maintained
+- Attribution to the Glass TOS Standard and Motion Activated / XMK is maintained
 - Any derivative framework must not claim to be Glass TOS certified unless it meets all requirements in this document
 - Companies may not use Glass TOS branding while operating non-compliant TOS agreements
 
@@ -208,5 +209,5 @@ This document is versioned. The current version is v1.0, April 2026. Future vers
 
 ---
 
-*Glass TOS v1.0 — DoAnything.com / XMK — Kyle Schmutzler*
+*Glass TOS v1.0 — Motion Activated / XMK — Kyle Schmutzler*
 *Open standard. Free to adopt. Trust by design.*

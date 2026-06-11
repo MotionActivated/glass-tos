@@ -172,5 +172,5 @@ After completing this checklist, tally your results and cross-reference with `CE
 
 ---
 
-*Glass TOS v1.0 — DoAnything.com / XMK — Kyle Schmutzler*
+*Glass TOS v1.0 — Motion Activated / XMK — Kyle Schmutzler*
 *This checklist is free to use and reproduce with attribution.*

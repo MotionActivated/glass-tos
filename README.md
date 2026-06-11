@@ -92,5 +92,5 @@ Future versions published at [glassTOS.com](https://glassTOS.com) (reserved).
 
 ---
 
-*Glass TOS v1.0 — DoAnything.com / XMK — Kyle Schmutzler*
+*Glass TOS v1.0 — Motion Activated / XMK — Kyle Schmutzler*
 *Open standard. Free to adopt. Trust by design.*

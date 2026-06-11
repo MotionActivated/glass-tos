@@ -170,5 +170,5 @@ Focus on Section 8 — data and AI training rights. Zero-retention default and t
 
 ---
 
-*Glass TOS v1.0 — DoAnything.com / XMK — Kyle Schmutzler*
+*Glass TOS v1.0 — Motion Activated / XMK — Kyle Schmutzler*
 *Open standard. Free to adopt. Trust by design.*
