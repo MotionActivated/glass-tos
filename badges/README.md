@@ -51,4 +51,4 @@ Badge links should point to this repository (later: the standard's own domain).
 
 ---
 
-*Glass TOS v1.0 — Motion Activated / XMK — Kyle Schmutzler*
+*Glass TOS v1.0 — The In Motion Standard / XMK — Kyle Schmutzler*

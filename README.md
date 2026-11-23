@@ -96,5 +96,5 @@ Future versions published in this repository. Canonical home: https://github.com
 
 ---
 
-*Glass TOS v1.0 — Motion Activated / XMK — Kyle Schmutzler*
+*Glass TOS v1.0 — The In Motion Standard / XMK — Kyle Schmutzler*
 *Open standard. Free to adopt. Trust by design.*
